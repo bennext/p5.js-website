@@ -20,6 +20,8 @@
     "build:p5-version": "tsx ./src/scripts/p5-version.ts",
     "custom:dev": "tsx ./src/scripts/branchTest.ts",
     "custom:cleanup": "tsx ./src/scripts/resetBranchTest.ts"
+    ,
+    "update:openprocessing-curation": "tsx ./src/scripts/update-openprocessing-curation.ts"
   },
   "engines": {
     "node": ">=22.0.0"
